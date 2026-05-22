@@ -215,5 +215,3 @@ cd frontend && npm run test:e2e
 MIT License — see [LICENSE](LICENSE) for details.
 
 ---
-
-**Built with ❤️ for job seekers everywhere**
