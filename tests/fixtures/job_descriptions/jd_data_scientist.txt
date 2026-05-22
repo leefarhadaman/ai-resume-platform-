@@ -1,0 +1,30 @@
+Data Scientist — DataFlow Inc (Hybrid, NYC)
+
+About the Role
+We are hiring a Data Scientist to develop machine learning models that drive product decisions and improve user experience.
+
+Responsibilities
+- Build and deploy machine learning models for recommendation and classification
+- Conduct A/B tests and analyze results to drive product decisions
+- Collaborate with engineering to productionize models
+- Communicate findings to non-technical stakeholders
+
+Required Skills
+- 3+ years of data science or ML engineering experience
+- Python (pandas, numpy, scikit-learn)
+- TensorFlow or PyTorch for deep learning
+- SQL for data extraction and analysis
+- Strong statistics and probability fundamentals
+- Experience with Jupyter notebooks and experiment tracking
+
+Preferred Skills
+- MLflow or similar experiment tracking
+- Spark for large-scale data processing
+- Experience with NLP or computer vision
+- Cloud ML platforms (AWS SageMaker, GCP Vertex AI)
+
+Education
+Master's or PhD in Statistics, Mathematics, Computer Science, or related field preferred.
+
+Compensation
+$140,000 – $180,000 USD

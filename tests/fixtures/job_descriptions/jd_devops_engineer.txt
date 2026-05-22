@@ -1,0 +1,31 @@
+DevOps / Platform Engineer — CloudBase (Remote)
+
+About the Role
+We are looking for a DevOps Engineer to build and maintain our cloud infrastructure, CI/CD pipelines, and observability stack.
+
+Responsibilities
+- Design and maintain Kubernetes clusters on AWS EKS
+- Build and improve CI/CD pipelines using GitHub Actions and ArgoCD
+- Implement infrastructure as code using Terraform
+- Set up and maintain monitoring with Prometheus and Grafana
+- Respond to and resolve production incidents
+
+Required Skills
+- 4+ years of DevOps or platform engineering experience
+- Kubernetes — cluster management, Helm charts, RBAC
+- Terraform for infrastructure as code
+- AWS (EKS, RDS, S3, IAM, VPC)
+- CI/CD pipelines (GitHub Actions, Jenkins, or CircleCI)
+- Linux system administration and bash scripting
+
+Preferred Skills
+- GitOps with ArgoCD or Flux
+- Service mesh (Istio or Linkerd)
+- Security scanning and compliance automation
+- Python or Go for tooling
+
+Education
+Bachelor's in Computer Science or equivalent experience.
+
+Compensation
+$140,000 – $175,000 USD
